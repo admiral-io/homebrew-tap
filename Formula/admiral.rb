@@ -5,13 +5,13 @@
 class Admiral < Formula
   desc "Admiral CLI - Platform Orchestrator"
   homepage "https://admiral.io/"
-  version "0.22.0"
+  version "0.23.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.22.0/admiral-v0.22.0_darwin_x86_64.tar.gz"
-      sha256 "ca98cee1cbdc4936a0093f7800cb715fe2ad1c5d5a19230bfad404918fb64f75"
+      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.23.0/admiral-v0.23.0_darwin_x86_64.tar.gz"
+      sha256 "6ae0628b9a41e73d33146caf18dfc8c5634700d48abd90ca22da83001883ba88"
 
       define_method(:install) do
         bin.install "admiral"
@@ -21,8 +21,8 @@ class Admiral < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.22.0/admiral-v0.22.0_darwin_arm64.tar.gz"
-      sha256 "8e0fda43952465ce8cdfa03db448358ad31381a720b038dcddf83be2d4a81e00"
+      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.23.0/admiral-v0.23.0_darwin_arm64.tar.gz"
+      sha256 "33ae4eab4bee25fba1462ae9fdd8d13a35e4e7fa2ba36f238a8a24a8e3afa69e"
 
       define_method(:install) do
         bin.install "admiral"
@@ -35,8 +35,8 @@ class Admiral < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.22.0/admiral-v0.22.0_linux_x86_64.tar.gz"
-      sha256 "da1754911699af1620e7c4d95c3c394b49fd2be733569c225c91cde4a944ec53"
+      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.23.0/admiral-v0.23.0_linux_x86_64.tar.gz"
+      sha256 "e1f1f58d42b4e0c795da25cb6995606da7dd52709a334dc87fb8d9ab2a18319c"
       define_method(:install) do
         bin.install "admiral"
         bash_completion.install "completions/admiral.bash" => "admiral"
@@ -45,8 +45,8 @@ class Admiral < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.22.0/admiral-v0.22.0_linux_arm64.tar.gz"
-      sha256 "08a0df084db498dbff7972ea9ade4935917e8c0d1e4edadb984f9367e05d7790"
+      url "https://github.com/admiral-io/admiral-cli/releases/download/v0.23.0/admiral-v0.23.0_linux_arm64.tar.gz"
+      sha256 "6e1b411e18e3db501ff9689b730a534cde85257b7257c85ab7aa7e0b8dc32b21"
       define_method(:install) do
         bin.install "admiral"
         bash_completion.install "completions/admiral.bash" => "admiral"
